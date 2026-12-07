@@ -2161,6 +2161,7 @@ PRODUCT_PACKAGES += \
     APUWareApusysServer \
     APUWareHmpServer \
     APUWareUtilsServer \
+    android.hardware.gnss-impl-mediatek \
     gf_fingerprint.default \
     haptic_core.default \
     hwcomposer.mtk_common \
@@ -2196,6 +2197,7 @@ PRODUCT_PACKAGES += \
     libancbase_848 \
     libasd \
     libbinderdebug \
+    libc++_shared \
     libcam.seninfn3d \
     libcam3_tranelapsedtime \
     libcam3_tranpriorityctrl \
@@ -2660,7 +2662,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.paytrigger@1.0-service \
     vendor.mediatek.hardware.pq@2.2-service \
     vendor.mediatek.hardware.tranHwInfo@1.0-service \
-    vendor.tne@1.0-service \
     vendor.trustonic.tee@1.1-service \
     vtservice_hidl \
     wpa_supplicant \
