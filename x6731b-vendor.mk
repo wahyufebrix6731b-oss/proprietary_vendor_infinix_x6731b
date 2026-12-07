@@ -1905,6 +1905,8 @@ PRODUCT_PACKAGES += \
     libpowerhal \
     libpowerhalwrap_vendor \
     libpqframework \
+    libprotobuf-cpp-full-3.9.1 \
+    libprotobuf-cpp-lite-3.9.1 \
     librgbwlightsensor \
     librpc \
     librt_extamp_intf \
@@ -1930,7 +1932,6 @@ PRODUCT_PACKAGES += \
     libthha \
     libtlcWidevineModularDrm \
     libtneclient \
-    libtranDatacenter \
     libtrancrypto \
     libtranlog \
     libtranradionet_mtk \
@@ -2250,7 +2251,6 @@ PRODUCT_PACKAGES += \
     libratconfig \
     librilfusion \
     libsmartcharging \
-    libtnev \
     libtrancamJsonConvertor \
     libtrancam_filelockmgr \
     libtrm \
@@ -2578,7 +2578,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.tranHwInfo@1.0.xml \
     vibrator-mtk-default.xml \
     AgentTest \
-    TransSchedTest \
     aee_aedv64_v2 \
     aee_dumpstatev_v2 \
     aeev_v2 \
@@ -2651,8 +2650,6 @@ PRODUCT_PACKAGES += \
     camerahalserver \
     mtkfusionrild \
     tetheroffloadservice \
-    trandatacenter \
-    tranradionet \
     vendor.mediatek.hardware.aee@1.1-service \
     vendor.mediatek.hardware.keymaster_attestation@1.1-service \
     vendor.mediatek.hardware.mmagent@1.1-service \
@@ -2663,7 +2660,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.paytrigger@1.0-service \
     vendor.mediatek.hardware.pq@2.2-service \
     vendor.mediatek.hardware.tranHwInfo@1.0-service \
-    vendor.storage@1.0-service \
     vendor.tne@1.0-service \
     vendor.trustonic.tee@1.1-service \
     vtservice_hidl \
@@ -2708,8 +2704,6 @@ PRODUCT_PACKAGES += \
     tran_ihh_cloudctl \
     tran_ocp \
     tran_tinymix \
-    tranlog \
-    tranlogconfig \
     verify_para \
     volte_clientapi_ua \
     volte_imcb \

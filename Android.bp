@@ -20837,6 +20837,82 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libprotobuf-cpp-full-3.9.1",
+    owner: "infinix",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libprotobuf-cpp-full-3.9.1.so",
+            ],
+            shared_libs: [
+                "libz",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libprotobuf-cpp-full-3.9.1.so",
+            ],
+            shared_libs: [
+                "libz",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libprotobuf-cpp-lite-3.9.1",
+    owner: "infinix",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libprotobuf-cpp-lite-3.9.1.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libprotobuf-cpp-lite-3.9.1.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "librgbwlightsensor",
     owner: "infinix",
     strip: {
@@ -21871,59 +21947,6 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libc++",
                 "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libtranDatacenter",
-    owner: "infinix",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libtranDatacenter.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libhwbinder",
-                "libbinder",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libexpat",
-                "libhidlbase",
-                "libhidltransport",
-                "vendor.transsion.hardware.trandatacenter@1.0",
-                "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libtranDatacenter.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libhwbinder",
-                "libbinder",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libexpat",
-                "libhidlbase",
-                "libhidltransport",
-                "vendor.transsion.hardware.trandatacenter@1.0",
-                "libc++",
                 "libm",
                 "libdl",
             ],
@@ -34666,35 +34689,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libtnev",
-    owner: "infinix",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libtnev.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libhidlbase",
-                "libutils",
-                "liblog",
-                "vendor.transsion.hardware.tne.tneengine@1.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libtrancamJsonConvertor",
     owner: "infinix",
     strip: {
@@ -44622,36 +44616,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "TransSchedTest",
-    owner: "infinix",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/TransSchedTest",
-            ],
-            shared_libs: [
-                "libc",
-                "libm",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libhidlbase",
-                "libhidltransport",
-                "vendor.transsion.performance.sched@1.0",
-                "libc++",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "aee_aedv64_v2",
     owner: "infinix",
     target: {
@@ -46966,72 +46930,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "trandatacenter",
-    owner: "infinix",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/trandatacenter",
-            ],
-            shared_libs: [
-                "libc",
-                "libhwbinder",
-                "libbinder",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libexpat",
-                "libhidlbase",
-                "libhidltransport",
-                "vendor.transsion.hardware.trandatacenter@1.0",
-                "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "tranradionet",
-    owner: "infinix",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/hw/tranradionet",
-            ],
-            shared_libs: [
-                "libtranssion_forkexecwrap",
-                "vendor.transsion.hardware.trannet-V1-ndk_platform",
-                "libbinder_ndk",
-                "liblog",
-                "libbase",
-                "libc++",
-                "libutils",
-                "libbinder",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "vendor.mediatek.hardware.aee@1.1-service",
     owner: "infinix",
     target: {
@@ -47348,36 +47246,6 @@ cc_prebuilt_binary {
                 "libbase",
                 "android.hardware.sensors@1.0",
                 "android.hardware.sensors@2.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor.storage@1.0-service",
-    owner: "infinix",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.storage@1.0-service",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libhidlbase",
-                "libutils",
-                "vendor.transsion.hardware.transtorage.storage@1.0",
                 "libc++",
                 "libc",
                 "libm",
@@ -48693,75 +48561,6 @@ cc_prebuilt_binary {
                 "libutils",
                 "liblog",
                 "libtinyalsa",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "tranlog",
-    owner: "infinix",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/tranlog",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libexpat",
-                "libbinder",
-                "libutils",
-                "libtranlog",
-                "libminizip",
-                "libhidlbase",
-                "libhidltransport",
-                "vendor.transsion.hardware.tranlog@1.0",
-                "libhwbinder",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "tranlogconfig",
-    owner: "infinix",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/tranlogconfig",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libexpat",
-                "libbinder",
-                "libutils",
-                "libtranlog",
-                "libhidlbase",
-                "libhidltransport",
-                "vendor.transsion.hardware.tranlogconfig@1.0",
-                "libhwbinder",
                 "libc++",
                 "libc",
                 "libm",
