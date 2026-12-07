@@ -1389,10 +1389,8 @@ PRODUCT_PACKAGES += \
     AVCSecureVdecCA_510 \
     HEVCSecureVdecCA_510 \
     VP9SecureVdecCA_510 \
-    arm.graphics-V1-ndk_platform \
     audio_common-aidl-cpp \
     audioclient-types-aidl-cpp \
-    libGLES_mali \
     libGLES_meow \
     libMEOW_data \
     libMEOW_gift \
@@ -1400,10 +1398,6 @@ PRODUCT_PACKAGES += \
     libMEOW_trace \
     libGLES_mali \
     framework-permission-aidl-cpp \
-    gc02m1_mipi_raw_IdxMgr \
-    gc02m1_mipi_raw_tuning \
-    gc02m1macro_mipi_raw_IdxMgr \
-    gc02m1macro_mipi_raw_tuning \
     android.hardware.audio.effect@6.0-impl \
     android.hardware.audio.effect@7.0-impl \
     android.hardware.bluetooth.audio@2.0-impl \
@@ -1427,7 +1421,6 @@ PRODUCT_PACKAGES += \
     gatekeeper.default \
     gatekeeper.trustonic \
     gps.default \
-    gralloc.common \
     gralloc.default \
     kmsetkey.default \
     kmsetkey.trustonic \
@@ -1447,32 +1440,13 @@ PRODUCT_PACKAGES += \
     thermal_hal \
     vendor.mediatek.hardware.bluetooth.audio@2.1-impl \
     vendor.mediatek.hardware.bluetooth.audio@2.2-impl \
-    vendor.mediatek.hardware.camera.atms@1.0-impl \
-    vendor.mediatek.hardware.camera.bgservice@1.1-impl \
     vendor.mediatek.hardware.keymaster_attestation@1.1-impl \
     vendor.mediatek.hardware.mms@1.6-impl \
     vendor.mediatek.hardware.mtkpower@1.2-impl \
     vendor.mediatek.hardware.nvram@1.1-impl \
-    vendor.mediatek.hardware.pq@2.15-impl \
     vendor.mediatek.hardware.videotelephony@1.0-impl \
     vibrator.default \
-    vulkan.mali \
-    lib3a.ae.core \
-    lib3a.ae \
-    lib3a.aishutter.models \
-    lib3a.awb.core \
-    lib3a.log \
     libAVCSecureVencCA_510 \
-    libCamera_gc02m1macromipiraw_Flash_Capture \
-    libCamera_gc02m1macromipiraw_Scene_Capture \
-    libCamera_gc02m1macromipiraw_Scene_Preview \
-    libCamera_gc02m1mipiraw_Scene_Capture \
-    libCamera_gc02m1mipiraw_Scene_Preview \
-    libCamera_pblcgc02m1macromipiraw_Flash_Capture \
-    libCamera_pblcgc02m1macromipiraw_Scene_Capture \
-    libCamera_pblcgc02m1macromipiraw_Scene_Preview \
-    libCamera_pblcgc02m1mipiraw_Scene_Capture \
-    libCamera_pblcgc02m1mipiraw_Scene_Preview \
     libCamera_pblcs5khm6sxmipiraw_360HDR \
     libCamera_pblcs5khm6sxmipiraw_3rd_Capture \
     libCamera_pblcs5khm6sxmipiraw_3rd_Capture_FD \
@@ -1491,7 +1465,6 @@ PRODUCT_PACKAGES += \
     libCamera_pblcs5khm6sxmipiraw_Facebeauty_preview_zoom2 \
     libCamera_pblcs5khm6sxmipiraw_FilmVideo_zoom1 \
     libCamera_pblcs5khm6sxmipiraw_FilmVideo_zoom2 \
-    libCamera_pblcs5khm6sxmipiraw_Flash_Capture \
     libCamera_pblcs5khm6sxmipiraw_HDR_MINUS_EV \
     libCamera_pblcs5khm6sxmipiraw_ISZ_preview \
     libCamera_pblcs5khm6sxmipiraw_LLHDR_0EV \
@@ -1508,12 +1481,9 @@ PRODUCT_PACKAGES += \
     libCamera_pblcs5khm6sxmipiraw_Resolution \
     libCamera_pblcs5khm6sxmipiraw_Resolution_ISZ_zoom \
     libCamera_pblcs5khm6sxmipiraw_Resolution_zoom \
-    libCamera_pblcs5khm6sxmipiraw_Scene_Capture \
-    libCamera_pblcs5khm6sxmipiraw_Scene_Capture_4cell \
     libCamera_pblcs5khm6sxmipiraw_Scene_Capture_Remosaic \
     libCamera_pblcs5khm6sxmipiraw_Scene_Filter \
     libCamera_pblcs5khm6sxmipiraw_Scene_PreFlash_Preview \
-    libCamera_pblcs5khm6sxmipiraw_Scene_Preview \
     libCamera_pblcs5khm6sxmipiraw_ShortVideo_zoom1 \
     libCamera_pblcs5khm6sxmipiraw_ShortVideo_zoom2 \
     libCamera_pblcs5khm6sxmipiraw_SuperNight \
@@ -1542,7 +1512,6 @@ PRODUCT_PACKAGES += \
     libCamera_pblcs5kjn1submipiraw_Default_Video \
     libCamera_pblcs5kjn1submipiraw_Dual_Video \
     libCamera_pblcs5kjn1submipiraw_FilmVideo \
-    libCamera_pblcs5kjn1submipiraw_Flash_Capture \
     libCamera_pblcs5kjn1submipiraw_G99_Beauty_MF \
     libCamera_pblcs5kjn1submipiraw_G99_Film_Capture \
     libCamera_pblcs5kjn1submipiraw_HDR_MINUS_EV \
@@ -1560,10 +1529,7 @@ PRODUCT_PACKAGES += \
     libCamera_pblcs5kjn1submipiraw_Resolution_MF_zoom1 \
     libCamera_pblcs5kjn1submipiraw_Resolution_Preview \
     libCamera_pblcs5kjn1submipiraw_Resolution_zoom1 \
-    libCamera_pblcs5kjn1submipiraw_Scene_Capture \
-    libCamera_pblcs5kjn1submipiraw_Scene_Capture_4cell \
     libCamera_pblcs5kjn1submipiraw_Scene_Capture_Face \
-    libCamera_pblcs5kjn1submipiraw_Scene_Preview \
     libCamera_pblcs5kjn1submipiraw_Scene_Preview_full \
     libCamera_pblcs5kjn1submipiraw_ShortVideo \
     libCamera_pblcs5kjn1submipiraw_SlimVideo_120Fps \
@@ -1590,28 +1556,6 @@ PRODUCT_PACKAGES += \
     libCamera_pblcs5kjn1submipiraw_Video_Makeup_1080P \
     libCamera_pblcs5kjn1submipiraw_Video_Makeup_720P \
     libCamera_pblcs5kjn1submipiraw_Video_Zoom1 \
-    libCamera_pbrogc02m1macromipiraw_E2EHDR_Preview \
-    libCamera_pbrogc02m1macromipiraw_E2EHDR_Video \
-    libCamera_pbrogc02m1macromipiraw_Face_Capture \
-    libCamera_pbrogc02m1macromipiraw_Flash_Capture \
-    libCamera_pbrogc02m1macromipiraw_HDR_Capture \
-    libCamera_pbrogc02m1macromipiraw_HDR_Preview \
-    libCamera_pbrogc02m1macromipiraw_HDR_Reconfig_Preview \
-    libCamera_pbrogc02m1macromipiraw_HDR_Reconfig_Video \
-    libCamera_pbrogc02m1macromipiraw_HDR_Video \
-    libCamera_pbrogc02m1macromipiraw_N3D_Capture \
-    libCamera_pbrogc02m1macromipiraw_N3D_Preview \
-    libCamera_pbrogc02m1macromipiraw_N3D_Video \
-    libCamera_pbrogc02m1macromipiraw_P1_YUV \
-    libCamera_pbrogc02m1macromipiraw_Scene_Capture \
-    libCamera_pbrogc02m1macromipiraw_Scene_Capture_4cell \
-    libCamera_pbrogc02m1macromipiraw_Scene_Preview \
-    libCamera_pbrogc02m1macromipiraw_Scene_Preview_4k \
-    libCamera_pbrogc02m1macromipiraw_Scene_Preview_ZSD_Flash \
-    libCamera_pbrogc02m1macromipiraw_Video_1080 \
-    libCamera_pbrogc02m1macromipiraw_Video_4k \
-    libCamera_pbrogc02m1mipiraw_Scene_Capture \
-    libCamera_pbrogc02m1mipiraw_Scene_Preview \
     libCamera_pbros5khm6sxmipiraw_360HDR \
     libCamera_pbros5khm6sxmipiraw_3rd_Capture \
     libCamera_pbros5khm6sxmipiraw_3rd_Capture_FD \
@@ -1620,18 +1564,14 @@ PRODUCT_PACKAGES += \
     libCamera_pbros5khm6sxmipiraw_Boken_Capture \
     libCamera_pbros5khm6sxmipiraw_Capture_Zoom1 \
     libCamera_pbros5khm6sxmipiraw_Capture_Zoom2 \
-    libCamera_pbros5khm6sxmipiraw_Flash_Capture \
     libCamera_pbros5khm6sxmipiraw_NHDR_0EV \
     libCamera_pbros5khm6sxmipiraw_Preview_Zoom1 \
     libCamera_pbros5khm6sxmipiraw_Preview_Zoom2 \
     libCamera_pbros5khm6sxmipiraw_Pro_scene \
     libCamera_pbros5khm6sxmipiraw_Resolution \
     libCamera_pbros5khm6sxmipiraw_Resolution_zoom \
-    libCamera_pbros5khm6sxmipiraw_Scene_Capture \
-    libCamera_pbros5khm6sxmipiraw_Scene_Capture_4cell \
     libCamera_pbros5khm6sxmipiraw_Scene_Capture_Remosaic \
     libCamera_pbros5khm6sxmipiraw_Scene_PreFlash_Preview \
-    libCamera_pbros5khm6sxmipiraw_Scene_Preview \
     libCamera_pbros5khm6sxmipiraw_SuperNight \
     libCamera_pbros5khm6sxmipiraw_Video \
     libCamera_pbros5khm6sxmipiraw_Video_1080p \
@@ -1653,7 +1593,6 @@ PRODUCT_PACKAGES += \
     libCamera_pbros5kjn1submipiraw_Default_Capture \
     libCamera_pbros5kjn1submipiraw_Default_Video \
     libCamera_pbros5kjn1submipiraw_FilmVideo \
-    libCamera_pbros5kjn1submipiraw_Flash_Capture \
     libCamera_pbros5kjn1submipiraw_Flash_Preview \
     libCamera_pbros5kjn1submipiraw_G99_Beauty_MF \
     libCamera_pbros5kjn1submipiraw_G99_Film_Capture \
@@ -1671,10 +1610,7 @@ PRODUCT_PACKAGES += \
     libCamera_pbros5kjn1submipiraw_Resolution_MF_zoom1 \
     libCamera_pbros5kjn1submipiraw_Resolution_Preview \
     libCamera_pbros5kjn1submipiraw_Resolution_zoom1 \
-    libCamera_pbros5kjn1submipiraw_Scene_Capture \
-    libCamera_pbros5kjn1submipiraw_Scene_Capture_4cell \
     libCamera_pbros5kjn1submipiraw_Scene_Capture_Face \
-    libCamera_pbros5kjn1submipiraw_Scene_Preview \
     libCamera_pbros5kjn1submipiraw_ShortVideo \
     libCamera_pbros5kjn1submipiraw_SlimVideo_120Fps \
     libCamera_pbros5kjn1submipiraw_SlimVideo_240Fps \
@@ -1711,7 +1647,6 @@ PRODUCT_PACKAGES += \
     libCamera_s5khm6sxmipiraw_Facebeauty_preview_zoom2 \
     libCamera_s5khm6sxmipiraw_FilmVideo_zoom1 \
     libCamera_s5khm6sxmipiraw_FilmVideo_zoom2 \
-    libCamera_s5khm6sxmipiraw_Flash_Capture \
     libCamera_s5khm6sxmipiraw_HDR_MINUS_EV \
     libCamera_s5khm6sxmipiraw_ISZ_preview \
     libCamera_s5khm6sxmipiraw_LLHDR_0EV \
@@ -1728,12 +1663,9 @@ PRODUCT_PACKAGES += \
     libCamera_s5khm6sxmipiraw_Resolution \
     libCamera_s5khm6sxmipiraw_Resolution_ISZ_zoom \
     libCamera_s5khm6sxmipiraw_Resolution_zoom \
-    libCamera_s5khm6sxmipiraw_Scene_Capture \
-    libCamera_s5khm6sxmipiraw_Scene_Capture_4cell \
     libCamera_s5khm6sxmipiraw_Scene_Capture_Remosaic \
     libCamera_s5khm6sxmipiraw_Scene_Filter \
     libCamera_s5khm6sxmipiraw_Scene_PreFlash_Preview \
-    libCamera_s5khm6sxmipiraw_Scene_Preview \
     libCamera_s5khm6sxmipiraw_ShortVideo_zoom1 \
     libCamera_s5khm6sxmipiraw_ShortVideo_zoom2 \
     libCamera_s5khm6sxmipiraw_SuperNight \
@@ -1762,7 +1694,6 @@ PRODUCT_PACKAGES += \
     libCamera_s5kjn1submipiraw_Default_Video \
     libCamera_s5kjn1submipiraw_Dual_Video \
     libCamera_s5kjn1submipiraw_FilmVideo \
-    libCamera_s5kjn1submipiraw_Flash_Capture \
     libCamera_s5kjn1submipiraw_G99_Beauty_MF \
     libCamera_s5kjn1submipiraw_G99_Film_Capture \
     libCamera_s5kjn1submipiraw_HDR_MINUS_EV \
@@ -1780,10 +1711,7 @@ PRODUCT_PACKAGES += \
     libCamera_s5kjn1submipiraw_Resolution_MF_zoom1 \
     libCamera_s5kjn1submipiraw_Resolution_Preview \
     libCamera_s5kjn1submipiraw_Resolution_zoom1 \
-    libCamera_s5kjn1submipiraw_Scene_Capture \
-    libCamera_s5kjn1submipiraw_Scene_Capture_4cell \
     libCamera_s5kjn1submipiraw_Scene_Capture_Face \
-    libCamera_s5kjn1submipiraw_Scene_Preview \
     libCamera_s5kjn1submipiraw_Scene_Preview_full \
     libCamera_s5kjn1submipiraw_ShortVideo \
     libCamera_s5kjn1submipiraw_SlimVideo_120Fps \
@@ -1824,13 +1752,10 @@ PRODUCT_PACKAGES += \
     lib_iir \
     lib_speech_enh \
     libaal_cust \
-    libaal_cust_func \
     libaal_key \
     libaal_mtk \
-    libaalservice \
     libadpcmdec_mtk \
     libaedv \
-    libaiselector \
     libalsautils \
     libapmonitor_vendor \
     libappgamepq \
@@ -1869,14 +1794,9 @@ PRODUCT_PACKAGES += \
     libbluetoothem_mtk \
     libbt-vendor \
     libbwc \
-    libcam.hal3a.log \
-    libcam.halsensor.hwintegration \
     libcam3_transerverengine \
-    libcamalgo.platform2 \
     libcamalgo.utility \
     libcamera2ndk_vendor \
-    libcameracustom.lens \
-    libcameracustom \
     libcapctrl \
     libcares_naptr \
     libcarrierconfig \
@@ -1906,7 +1826,6 @@ PRODUCT_PACKAGES += \
     libcvsd_mtk \
     libdecrypt \
     libdeviceauthen \
-    libdpframework \
     libdre \
     libdts-eagle-shared \
     libdtsdsec \
@@ -1918,7 +1837,6 @@ PRODUCT_PACKAGES += \
     libged \
     libgpu_aux \
     libgpud \
-    libgpudataproducer \
     libgralloc_extra \
     libgralloc_metadata \
     libgralloctypes_mtk \
@@ -1943,17 +1861,7 @@ PRODUCT_PACKAGES += \
     libmp3dec_mtk \
     libmsbc_mtk \
     libmtk_bsg \
-    libmtk_drvb \
     libmtkares \
-    libmtkcam.atmseventmgr \
-    libmtkcam.eventcallback \
-    libmtkcam_debugutils \
-    libmtkcam_metadata \
-    libmtkcam_modulehelper \
-    libmtkcam_stdutils \
-    libmtkcam_sysutils \
-    libmtkcam_tuning_utils \
-    libmtkcam_ulog \
     libmtkcutils \
     libmtkhardware_legacy \
     libmtklimiter_vendor \
@@ -1979,12 +1887,9 @@ PRODUCT_PACKAGES += \
     libmvpu_runtime_pub \
     libmvpuop_mtk_cv \
     libmvpuop_mtk_nn \
-    libneuralnetworks_sl_driver_mtk_prebuilt \
     libneuroeara \
-    libneuron_adapter_mgvi \
     libneuron_graph_delegate.mtk \
     libneuropilot_hal_utils \
-    libnir_neon_driver \
     libnir_neon_driver_ndk.mtk.vndk \
     libnpagent \
     libnvram \
@@ -1998,10 +1903,7 @@ PRODUCT_PACKAGES += \
     libpower_timer \
     libpowerhal \
     libpowerhalwrap_vendor \
-    libpq_cust_base \
-    libpq_prot \
     libpqframework \
-    libpqparamparser \
     librgbwlightsensor \
     librpc \
     librt_extamp_intf \
@@ -2169,26 +2071,6 @@ PRODUCT_PACKAGES += \
     s5khm6sx_mipi_raw_tuning \
     s5kjn1sub_mipi_raw_IdxMgr \
     s5kjn1sub_mipi_raw_tuning \
-    pblcgc02m1_mipi_raw_IdxMgr \
-    pblcgc02m1_mipi_raw_tuning \
-    pblcgc02m1macro_mipi_raw_IdxMgr \
-    pblcgc02m1macro_mipi_raw_tuning \
-    pblcs5khm6sx_mipi_raw_IdxMgr \
-    pblcs5khm6sx_mipi_raw_tuning \
-    pblcs5kjn1sub_mipi_raw_IdxMgr \
-    pblcs5kjn1sub_mipi_raw_tuning \
-    pbrogc02m1_mipi_raw_IdxMgr \
-    pbrogc02m1_mipi_raw_tuning \
-    pbrogc02m1macro_mipi_raw_IdxMgr \
-    pbrogc02m1macro_mipi_raw_tuning \
-    pbros5khm6sx_mipi_raw_IdxMgr \
-    pbros5khm6sx_mipi_raw_tuning \
-    pbros5kjn1sub_mipi_raw_IdxMgr \
-    pbros5kjn1sub_mipi_raw_tuning \
-    s5khm6sx_mipi_raw_IdxMgr \
-    s5khm6sx_mipi_raw_tuning \
-    s5kjn1sub_mipi_raw_IdxMgr \
-    s5kjn1sub_mipi_raw_tuning \
     shared-file-region-aidl-cpp \
     libaudiopreprocessing_mtk \
     libdtsaudio \
@@ -2260,18 +2142,13 @@ PRODUCT_PACKAGES += \
     librcs_interface \
     librcs_volte_core \
     libstagefright_softomx_plugin \
-    libvcodec_utility \
     libvcodec_utility_plat.mt6789 \
-    libvcodec_utility_v3a \
-    libvcodecdrv \
-    libvcodecdrv_v3a \
     libvolte_core_shr \
     libvolte_xdmc_shr \
     libvp8dec_sa.ca7 \
     libvp8enc_sa.ca7 \
     libvp9dec_sa.ca7 \
     libvpud_vcodec \
-    libvpudv3a_vcodec \
     libvpx \
     libvcodec_utility \
     libvcodec_utility_v3a \
@@ -2293,191 +2170,47 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.lomoeffect@1.0-impl \
     sensors.mediatek.V2.0 \
     sensors.mt6789 \
-    vendor.mediatek.hardware.camera.ccap@1.0-impl \
-    vendor.mediatek.hardware.camera.isphal@1.0-impl \
-    vendor.mediatek.hardware.camera.isphal@1.1-impl \
-    vendor.mediatek.hardware.camera.lomoeffect@1.0-impl \
     lbs_hidl_service-impl \
-    lib3a.ae.stat \
-    lib3a.af.assist \
-    lib3a.af.assist.utils \
-    lib3a.af.core \
-    lib3a.af \
-    lib3a.alsflicker \
-    lib3a.ccudrv \
-    lib3a.ccuif \
-    lib3a.custom.ae \
-    lib3a.dce \
-    lib3a.flash \
-    lib3a.flicker \
-    lib3a.gma \
-    lib3a.lce \
-    lib3a.n3d3a \
-    lib3a.sensors.color \
-    lib3a.sensors.flicker \
-    libDR \
     libFy-3A-Core \
     libFy-3A-Param \
-    libImageEval \
-    libNvLutEffect \
-    libSonyIMX230PdafLibrary \
-    libSonyIMX230PdafLibraryWrapper \
-    libSonyIMX338PdafLibrary \
-    libSonyIMX338PdafLibraryWrapper \
-    libSonyIMX386PdafLibrary \
-    libSonyIMX386PdafLibraryWrapper \
-    libSonyIMX519PdafLibrary \
-    libSonyIMX519PdafLibraryWrapper \
-    libTranASD \
-    libTranArcFilter \
-    libTranArcFlashNew \
-    libTranArcHDR \
-    libTranArcLLHDR \
-    libTranArcLowLight \
-    libTranArcNightHawk \
-    libTranAutoColorLevel \
-    libTranBefMakeup \
-    libTranColorEnhance \
-    libTranDenoise \
-    libTranExtImgProc \
     libTranExtImgThread \
-    libTranEyeDetect \
-    libTranGenderDetect \
-    libTranHumanLight \
-    libTranITDFaceBeauty \
-    libTranMSFilter \
-    libTranMagicSky \
-    libTranMegDualDepth \
-    libTranMegDualDepthtoBokeh \
-    libTranMegDualRefocus \
-    libTranMegHumanEffect \
-    libTranPlatHW \
-    libTranSTPRRepair \
-    libTranSTSingleBlur \
-    libTranSlimBody \
-    libTranSmartDetection \
-    libTranSuperResolution \
     libTranVideoFilter \
     libTranVideoLuminousEffects \
-    libTranVideoSupeNightYuv \
-    libTran_Log \
-    libTran_mtkPowerAPI \
     libTranfacFunction \
     libVkLayer_mtk_rt_sdk \
-    libWaterMarkProc \
     lib_eara_io_scndet \
     lib_eara_io_service \
     lib_eara_io_systracer \
     lib_eara_io_timer \
     lib_eara_io_util \
-    libaaa_ltm \
-    libaaa_ltmx \
     libaacvibrator \
-    libacdk \
-    libaiawb_moon \
-    libaiawb_p1ggm \
-    libaiawb_sun \
-    libaibc_tuning \
-    libaibc_tuning_p2 \
-    libaibc_tuning_p3 \
-    libaibc_tuning_p4 \
     libaibld \
-    libaidepth_tuning \
     libaipe_bokeh \
-    libamipengine \
-    libanc_dc_base \
     libanc_hdr \
     libanc_hdr_adapter_s5khm6sx_17201842_back_g97 \
     libanc_hdr_adapter_s5khm6sx_17201842_back_g97_fast \
     libanc_hdr_adapter_s5kjn1_17201850_front_g97 \
     libancbase \
     libancbase_848 \
-    libarcsoft_high_dynamic_range \
-    libarcsoft_low_light_hdr \
-    libarcsoft_low_light_shot \
-    libarcsoft_night_hawk \
-    libarcsoft_torch_portrait_night \
     libasd \
     libbinderdebug \
-    libcalculatesharpness \
-    libcam.afhal \
-    libcam.chdr \
-    libcam.feature_utils \
-    libcam.hal3a.cctsvr \
-    libcam.hal3a.v3.ae \
-    libcam.hal3a.v3.ai3a \
-    libcam.hal3a.v3.awb \
-    libcam.hal3a.v3.dng \
-    libcam.hal3a.v3.fsmgr \
-    libcam.hal3a.v3.lscMgr \
-    libcam.hal3a.v3.lsctbl.50 \
-    libcam.hal3a.v3.nvram.50 \
-    libcam.hal3a.v3.platform \
-    libcam.hal3a.v3.resultpool \
-    libcam.hal3a.v3 \
-    libcam.halisp.buf \
-    libcam.halisp.common \
-    libcam.halisp \
-    libcam.halsensor \
-    libcam.iopipe \
-    libcam.isptuning \
-    libcam.pdtblgen \
     libcam.seninfn3d \
-    libcam.tuning.cache \
-    libcam.utils.sensorprovider \
-    libcam.vhdr \
     libcam3_tranelapsedtime \
     libcam3_tranpriorityctrl \
     libcam3_tranwatchdogmonitor \
-    libcam3atms_profiles \
     libcamalgo.3dnr \
     libcamalgo.dngop \
     libcamalgo.eis \
     libcamalgo.fdft \
     libcamalgo.fsc \
     libcamalgo.gyro \
-    libcamalgo.ispfeature \
     libcamalgo.lmv \
-    libcamalgo.lsc \
     libcamalgo.n3d \
     libcamalgo.nr \
     libcamalgo.platform \
-    libcamalgo.rotate \
-    libcamalgo.vsf \
     libcamalgo.warp \
-    libcamdrv_isp \
-    libcamdrv_tuning_mgr \
-    libcamdrv_twin \
-    libcamera.custom.pd_buf_mgr \
-    libcamera.customae \
-    libcamera.customaf \
-    libcamera.customawb \
-    libcamera.customflk \
-    libcameracustom.camera.3a \
-    libcameracustom.camera.isp \
-    libcameracustom.camera.sensors \
-    libcameracustom.camera_exif \
-    libcameracustom.flashlight \
-    libcameracustom.plugin \
-    libcolorenhance_64 \
-    libcolorlevel \
     libcomposer_ext \
     libcppbor_external \
-    libdenoise \
-    libdip_drv \
-    libdip_postproc \
-    libeffect_hal \
-    libeffecthal.base \
-    libeyedetector \
-    libfacesattribute \
-    libfeature.face \
-    libfeature.stereo.provider \
-    libfeature.vsdof.hal \
-    libfeature_3dnr \
-    libfeature_fsc \
-    libfeature_lmv \
-    libfeature_rss \
-    libfeatureiodrv_mem \
     libfft_vendor \
     libforkexecwrap \
     libgf_hal \
@@ -2491,81 +2224,16 @@ PRODUCT_PACKAGES += \
     libhwm \
     libifcutils_mtk \
     libimagebuffer_wrapper \
-    libimageio \
-    libimageio_plat_drv \
-    libimageio_plat_pipe \
-    libitdfacebeauty \
     libkeystore-engine-wifi-hidl \
     libkmsetkey \
     libksensor \
-    liblpcnr \
-    libmagicsky_64 \
     libminizip \
     libmipc \
     libmmagent \
-    libmnl \
-    libmorpho_HDSR \
-    libmorpho_video_stabilizer \
-    libmpbase \
-    libmsnr \
     libmtk-fusion-ril-prop-vsim \
     libmtk-ril \
-    libmtkcam.featurepipe.capture \
-    libmtkcam.featurepipe.depthmap \
-    libmtkcam.featurepipe.streaming \
-    libmtkcam.featurepipe.vsdof_util \
-    libmtkcam.logicalmodule \
-    libmtkcam_3rdparty.core \
-    libmtkcam_3rdparty.customer \
-    libmtkcam_3rdparty.mtk \
-    libmtkcam_3rdparty \
     libmtkcam_3rdparty.thread \
-    libmtkcam_calibration_convertor \
-    libmtkcam_calibration_provider \
-    libmtkcam_device3_app \
-    libmtkcam_device3_hal \
-    libmtkcam_device3_hidl \
-    libmtkcam_device3_hidlutils \
-    libmtkcam_device3_utils \
-    libmtkcam_devicesessionpolicy \
-    libmtkcam_diputils \
-    libmtkcam_exif \
-    libmtkcam_fdvt \
-    libmtkcam_featurepolicy \
-    libmtkcam_featureutils \
-    libmtkcam_fwkutils \
-    libmtkcam_grallocutils \
-    libmtkcam_hwnode \
-    libmtkcam_hwutils \
-    libmtkcam_imem \
-    libmtkcam_imgbuf \
-    libmtkcam_mapping_mgr \
-    libmtkcam_metastore \
-    libmtkcam_mfb \
-    libmtkcam_modulefactory_aaa \
-    libmtkcam_modulefactory_custom \
-    libmtkcam_modulefactory_drv \
-    libmtkcam_modulefactory_utils \
-    libmtkcam_owe \
-    libmtkcam_pipeline \
-    libmtkcam_pipeline_fbm \
-    libmtkcam_pipelinemodel \
-    libmtkcam_pipelinemodel_adapter \
-    libmtkcam_pipelinemodel_capture \
-    libmtkcam_pipelinemodel_isp \
-    libmtkcam_pipelinemodel_session \
-    libmtkcam_pipelinemodel_utils \
-    libmtkcam_pipelinemodel_zsl \
     libmtkcam_pipelinepolicy-aov \
-    libmtkcam_pipelinepolicy-security \
-    libmtkcam_pipelinepolicy-smvr \
-    libmtkcam_pipelinepolicy \
-    libmtkcam_pipelinepolicy_factory \
-    libmtkcam_prerelease \
-    libmtkcam_rsc \
-    libmtkcam_scenariorecorder \
-    libmtkcam_streamutils \
-    libmtkcam_synchelper \
     libmtkconfig \
     libmtkconfigutils \
     libmtkisp_metadata \
@@ -2575,44 +2243,25 @@ PRODUCT_PACKAGES += \
     libmtktinyxml \
     libmtkutils \
     libneuron_platform \
-    libneuron_runtime.5 \
     libnnp \
     libnpagent_server \
     libpn557_fw \
-    libportrait_repair_ppl3_ocl \
     libratconfig \
-    libremosaic_wrapper \
-    libremosaiclib \
     librilfusion \
-    librmsclib1 \
-    libsegmention \
-    libsegmentionPre \
     libsmartcharging \
-    libsmartdetector \
-    libst_mobile \
-    libstblur_capture_api \
-    libstereoinfoaccessor_vsdof \
-    libtflite_native_gainference \
-    libtflite_native_seginference \
     libtnev \
     libtrancamJsonConvertor \
     libtrancam_filelockmgr \
     libtrm \
-    libvainr_model \
     libvendor.goodix.hardware.biometrics.fingerprint@2.1 \
     libvia-ril \
     libviamipc-ril \
     libvideofilmeffect \
     libvideofilter_cl_64 \
     libvpu \
-    libwa_depth \
-    libwa_dof \
-    libwa_refocus \
-    libwa_rtdof \
     libwifi-hal \
     libwifitest \
     libwpfa \
-    libyuvenhance \
     libz_stable \
     lib3a.ae.stat \
     lib3a.af.assist \
@@ -2839,7 +2488,6 @@ PRODUCT_PACKAGES += \
     libwa_rtdof \
     libyuvenhance \
     libmtkcam_streaminfo_plugin-p1stt \
-    libmtkcam_streaminfo_plugin-p1stt \
     nfc_nci_nxp_snxxx \
     nwk_opt_imp \
     vendor.aac.hardware.richtap.vibrator-V1-ndk_platform \
@@ -2881,27 +2529,13 @@ PRODUCT_PACKAGES += \
     libgralloc_extra_sys \
     libsf_cpupolicy \
     libstagefright_wfd_mtk \
-    vendor.mediatek.hardware.mms@1.0 \
-    vendor.mediatek.hardware.mms@1.1 \
-    vendor.mediatek.hardware.mms@1.2 \
-    vendor.mediatek.hardware.mms@1.3 \
     vendor.mediatek.hardware.mtkpower-V1-ndk \
-    vendor.mediatek.hardware.mtkpower@1.0 \
-    vendor.mediatek.hardware.mtkpower@1.1 \
-    vendor.mediatek.hardware.mtkpower@1.2 \
-    vendor.mediatek.hardware.mtkradioex@3.0 \
-    vendor.mediatek.hardware.pq@2.0 \
-    vendor.mediatek.hardware.pq@2.1 \
-    vendor.mediatek.hardware.pq@2.2 \
-    vendor.mediatek.hardware.pq@2.3 \
     vendor.mediatek.hardware.videotelephony-V1-ndk \
-    vendor.mediatek.hardware.videotelephony@1.0 \
     libarcsoft_chart_free_calibration \
     libarcsoft_dualcam_wt_calibration \
     libarcsoft_dualcam_wt_verification \
     libcalibverifyW_T \
     vendor.mediatek.hardware.composer_ext-V1-ndk \
-    vendor.mediatek.hardware.composer_ext@1.0 \
     GoogleTetheringResOverlay \
     InProcessTetheringResOverlay \
     NetworkStackGoogleResOverlay \
@@ -2970,7 +2604,6 @@ PRODUCT_PACKAGES += \
     doeapp-memtester \
     doeapp-sat \
     dtc_vendor \
-    dumpfaultd.mt6789 \
     dumpsys \
     eara_io_service \
     em_hidl \
@@ -2994,7 +2627,6 @@ PRODUCT_PACKAGES += \
     android.hardware.drm@1.4-service.widevine \
     android.hardware.gatekeeper@1.0-service \
     android.hardware.gnss-service.mediatek \
-    android.hardware.graphics.allocator@4.0-service-mediatek.mt6789 \
     android.hardware.graphics.composer@2.1-service \
     android.hardware.graphics.composer@2.3-service \
     android.hardware.graphics.composer@2.4-service \
@@ -3013,7 +2645,6 @@ PRODUCT_PACKAGES += \
     android.hardware.usb@1.2-service-mediatekv2 \
     android.hardware.vibrator-service.mediatek \
     android.hardware.wifi@1.0-service-lazy \
-    camerahalserver \
     hostapd \
     android.hardware.graphics.allocator@4.0-service-mediatek.mt6789 \
     camerahalserver \
@@ -3037,7 +2668,6 @@ PRODUCT_PACKAGES += \
     vtservice_hidl \
     wpa_supplicant \
     ipsec_mon \
-    jpegtool \
     kmsetkey_ca.trustonic \
     lbs_hidl_service \
     loghidlvendorservice \
@@ -3079,7 +2709,6 @@ PRODUCT_PACKAGES += \
     tran_tinymix \
     tranlog \
     tranlogconfig \
-    v3avpud.mt6789 \
     verify_para \
     volte_clientapi_ua \
     volte_imcb \
