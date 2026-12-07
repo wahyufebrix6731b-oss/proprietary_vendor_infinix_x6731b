@@ -1898,6 +1898,7 @@ PRODUCT_PACKAGES += \
     libnxp_extamp_intf \
     liboemcrypto \
     libperfctl_vendor \
+    libpixelflinger \
     libpkm \
     libpnpmgr \
     libpower_timer \
