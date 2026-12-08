@@ -1794,7 +1794,6 @@ PRODUCT_PACKAGES += \
     libbluetoothem_mtk \
     libbt-vendor \
     libbwc \
-    libcam3_transerverengine \
     libcamalgo.utility \
     libcamera2ndk_vendor \
     libcapctrl \
@@ -2166,10 +2165,7 @@ PRODUCT_PACKAGES += \
     haptic_core.default \
     hwcomposer.mtk_common \
     hwcomposer.mtk_fold \
-    android.hardware.camera.provider@2.6-impl-mediatek \
     vendor.mediatek.hardware.camera.ccap@1.0-impl \
-    vendor.mediatek.hardware.camera.isphal@1.0-impl \
-    vendor.mediatek.hardware.camera.isphal@1.1-impl \
     vendor.mediatek.hardware.camera.lomoeffect@1.0-impl \
     sensors.mediatek.V2.0 \
     sensors.mt6789 \
@@ -2198,7 +2194,6 @@ PRODUCT_PACKAGES += \
     libasd \
     libbinderdebug \
     libc++_shared \
-    libcam.seninfn3d \
     libcam3_tranelapsedtime \
     libcam3_tranpriorityctrl \
     libcam3_tranwatchdogmonitor \
@@ -2237,7 +2232,6 @@ PRODUCT_PACKAGES += \
     libmtk-fusion-ril-prop-vsim \
     libmtk-ril \
     libmtkcam_3rdparty.thread \
-    libmtkcam_pipelinepolicy-aov \
     libmtkconfig \
     libmtkconfigutils \
     libmtkisp_metadata \
@@ -2273,7 +2267,6 @@ PRODUCT_PACKAGES += \
     lib3a.af \
     lib3a.alsflicker \
     lib3a.ccudrv \
-    lib3a.ccuif \
     lib3a.custom.ae \
     lib3a.dce \
     lib3a.flash \
@@ -2305,7 +2298,6 @@ PRODUCT_PACKAGES += \
     libTranBefMakeup \
     libTranColorEnhance \
     libTranDenoise \
-    libTranExtImgProc \
     libTranEyeDetect \
     libTranGenderDetect \
     libTranHumanLight \
@@ -2319,7 +2311,6 @@ PRODUCT_PACKAGES += \
     libTranPlatHW \
     libTranSTPRRepair \
     libTranSTSingleBlur \
-    libTranSlimBody \
     libTranSmartDetection \
     libTranSuperResolution \
     libTranVideoSupeNightYuv \
@@ -2328,7 +2319,6 @@ PRODUCT_PACKAGES += \
     libWaterMarkProc \
     libaaa_ltm \
     libaaa_ltmx \
-    libacdk \
     libaiawb_moon \
     libaiawb_p1ggm \
     libaiawb_sun \
@@ -2345,31 +2335,10 @@ PRODUCT_PACKAGES += \
     libarcsoft_night_hawk \
     libarcsoft_torch_portrait_night \
     libcalculatesharpness \
-    libcam.afhal \
-    libcam.chdr \
-    libcam.feature_utils \
-    libcam.hal3a.cctsvr \
-    libcam.hal3a.v3.ae \
-    libcam.hal3a.v3.ai3a \
-    libcam.hal3a.v3.awb \
-    libcam.hal3a.v3.dng \
-    libcam.hal3a.v3.fsmgr \
-    libcam.hal3a.v3.lscMgr \
     libcam.hal3a.v3.lsctbl.50 \
-    libcam.hal3a.v3.nvram.50 \
-    libcam.hal3a.v3.platform \
-    libcam.hal3a.v3.resultpool \
-    libcam.hal3a.v3 \
     libcam.halisp.buf \
-    libcam.halisp.common \
-    libcam.halisp \
-    libcam.halsensor \
-    libcam.iopipe \
-    libcam.isptuning \
-    libcam.pdtblgen \
     libcam.tuning.cache \
     libcam.utils.sensorprovider \
-    libcam.vhdr \
     libcam3atms_profiles \
     libcamalgo.ispfeature \
     libcamalgo.lsc \
@@ -2398,14 +2367,10 @@ PRODUCT_PACKAGES += \
     libeffecthal.base \
     libeyedetector \
     libfacesattribute \
-    libfeature.face \
-    libfeature.stereo.provider \
-    libfeature.vsdof.hal \
     libfeature_3dnr \
     libfeature_fsc \
     libfeature_lmv \
     libfeature_rss \
-    libfeatureiodrv_mem \
     libimageio \
     libimageio_plat_drv \
     libimageio_plat_pipe \
@@ -2417,60 +2382,25 @@ PRODUCT_PACKAGES += \
     libmorpho_video_stabilizer \
     libmpbase \
     libmsnr \
-    libmtkcam.featurepipe.capture \
-    libmtkcam.featurepipe.depthmap \
-    libmtkcam.featurepipe.streaming \
-    libmtkcam.featurepipe.vsdof_util \
     libmtkcam.logicalmodule \
     libmtkcam_3rdparty.core \
-    libmtkcam_3rdparty.customer \
-    libmtkcam_3rdparty.mtk \
-    libmtkcam_3rdparty \
     libmtkcam_calibration_convertor \
-    libmtkcam_calibration_provider \
-    libmtkcam_device3_app \
-    libmtkcam_device3_hal \
-    libmtkcam_device3_hidl \
-    libmtkcam_device3_hidlutils \
-    libmtkcam_device3_utils \
-    libmtkcam_devicesessionpolicy \
     libmtkcam_diputils \
     libmtkcam_exif \
     libmtkcam_fdvt \
-    libmtkcam_featurepolicy \
-    libmtkcam_featureutils \
     libmtkcam_fwkutils \
     libmtkcam_grallocutils \
-    libmtkcam_hwnode \
-    libmtkcam_hwutils \
     libmtkcam_imem \
     libmtkcam_imgbuf \
-    libmtkcam_mapping_mgr \
-    libmtkcam_metastore \
     libmtkcam_mfb \
-    libmtkcam_modulefactory_aaa \
     libmtkcam_modulefactory_custom \
-    libmtkcam_modulefactory_drv \
     libmtkcam_modulefactory_utils \
     libmtkcam_owe \
-    libmtkcam_pipeline \
     libmtkcam_pipeline_fbm \
-    libmtkcam_pipelinemodel \
-    libmtkcam_pipelinemodel_adapter \
-    libmtkcam_pipelinemodel_capture \
-    libmtkcam_pipelinemodel_isp \
-    libmtkcam_pipelinemodel_session \
-    libmtkcam_pipelinemodel_utils \
-    libmtkcam_pipelinemodel_zsl \
-    libmtkcam_pipelinepolicy-security \
-    libmtkcam_pipelinepolicy-smvr \
-    libmtkcam_pipelinepolicy \
-    libmtkcam_pipelinepolicy_factory \
     libmtkcam_prerelease \
     libmtkcam_rsc \
     libmtkcam_scenariorecorder \
     libmtkcam_streamutils \
-    libmtkcam_synchelper \
     libneuron_runtime.5 \
     libportrait_repair_ppl3_ocl \
     libremosaic_wrapper \
@@ -2490,7 +2420,6 @@ PRODUCT_PACKAGES += \
     libwa_refocus \
     libwa_rtdof \
     libyuvenhance \
-    libmtkcam_streaminfo_plugin-p1stt \
     nfc_nci_nxp_snxxx \
     nwk_opt_imp \
     vendor.aac.hardware.richtap.vibrator-V1-ndk_platform \
@@ -2671,7 +2600,6 @@ PRODUCT_PACKAGES += \
     mcDriverDaemon \
     md_monitor \
     md_monitor_ctrl \
-    meta_tst \
     mnld \
     mrdump_tool \
     mt6660_calibration \
