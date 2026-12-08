@@ -1417,7 +1417,6 @@ PRODUCT_PACKAGES += \
     audio.usb.default \
     audio_policy.stub \
     awinic.audio.effect \
-    face.default \
     gatekeeper.default \
     gatekeeper.trustonic \
     gps.default \
